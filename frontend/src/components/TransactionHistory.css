@@ -16,6 +16,42 @@
   font-size: 1.5rem;
 }
 
+.transaction-header-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.filter-toggle-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid #e0e0e0;
+  background: white;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.filter-toggle-btn:hover {
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.filter-toggle-btn.active {
+  background: #667eea;
+  color: white;
+  border-color: #667eea;
+}
+
+.filter-toggle-btn svg {
+  font-size: 1.1rem;
+}
+
 .wallet-filter {
   padding: 0.5rem 1rem;
   background: #e3f2fd;
@@ -80,6 +116,11 @@
   border-radius: 12px;
   font-size: 0.85rem;
   font-weight: 600;
+}
+
+.transaction-status svg {
+  font-size: 1rem;
+  flex-shrink: 0;
 }
 
 .transaction-status.confirmed {

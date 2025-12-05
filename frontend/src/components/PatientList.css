@@ -85,6 +85,12 @@
   color: #666;
 }
 
+.patient-info-item svg {
+  font-size: 1.1rem;
+  color: #667eea;
+  flex-shrink: 0;
+}
+
 .patient-wallet {
   margin-top: 1rem;
   padding-top: 1rem;

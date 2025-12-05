@@ -152,6 +152,17 @@
   gap: 0.5rem;
 }
 
+.record-meta-item svg {
+  font-size: 1.1rem;
+  color: #667eea;
+  flex-shrink: 0;
+}
+
+.record-status svg {
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
 .record-status {
   display: inline-flex;
   align-items: center;
@@ -203,5 +214,3 @@
     gap: 0.5rem;
   }
 }
-
-
